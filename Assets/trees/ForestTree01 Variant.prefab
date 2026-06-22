@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1425200808197859373
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 6995150802818894972, guid: 89c576f8041a438408f4573ea963e915, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 14.1527195
+      objectReference: {fileID: 0}
+    - target: {fileID: 6995150802818894972, guid: 89c576f8041a438408f4573ea963e915, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.210024
+      objectReference: {fileID: 0}
+    - target: {fileID: 6995150802818894972, guid: 89c576f8041a438408f4573ea963e915, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 39.438522
+      objectReference: {fileID: 0}
+    - target: {fileID: 6995150802818894972, guid: 89c576f8041a438408f4573ea963e915, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6995150802818894972, guid: 89c576f8041a438408f4573ea963e915, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6995150802818894972, guid: 89c576f8041a438408f4573ea963e915, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6995150802818894972, guid: 89c576f8041a438408f4573ea963e915, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6995150802818894972, guid: 89c576f8041a438408f4573ea963e915, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6995150802818894972, guid: 89c576f8041a438408f4573ea963e915, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6995150802818894972, guid: 89c576f8041a438408f4573ea963e915, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8845699034163296025, guid: 89c576f8041a438408f4573ea963e915, type: 3}
+      propertyPath: m_Name
+      value: ForestTree01 Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 89c576f8041a438408f4573ea963e915, type: 3}
